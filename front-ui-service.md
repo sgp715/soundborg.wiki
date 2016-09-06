@@ -1,5 +1,5 @@
 * Technologies
-* * Docker
-* * Docker Compose 
-* * React
-* * Bower
+** Docker
+** Docker Compose 
+** React
+** Bower
